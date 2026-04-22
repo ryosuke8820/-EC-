@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-04-22T16:45:31.180027",
+  "products": [
+    {
+      "product_code": "SKU-001",
+      "title": "プレミアム保湿クリーム 50g｜高濃度ヒアルロン酸｜NatureCraft",
+      "body_html": "<h2>「プレミアム保湿クリーム 50g」について</h2>\n<p>\n毎日使うものだから、本当に良いものを選んでほしい。<br>\nNatureCraftの<strong>プレミアム保湿クリーム 50g</strong>は、<strong>高濃度ヒアルロン酸</strong>を採用した、\n日々のケアをもっと丁寧にしたい方のためのアイテムです。\n</p>\n\n<h3>特徴・成分</h3>\n<ul>\n  <li>高濃度ヒアルロン酸</li>\n  <li>セラミド配合</li>\n  <li>無香料</li>\n  <li>無着色</li>\n  <li>パラベンフリー</li>\n</ul>\n\n<h3>おすすめの使用シーン</h3>\n<ul>\n  <li>朝晩のスキンケア</li>\n  <li>化粧下地として</li>\n  <li>乾燥が気になる部位への集中ケア</li>\n</ul>\n\n<h3>こんな方におすすめ</h3>\n<p>20〜40代女性・乾燥肌の方・敏感肌の方</p>\n\n<h3>ブランドについて</h3>\n<p>\n<strong>NatureCraft</strong>は「自然の力と職人の技で、日々のケアをもっと豊かに」をコンセプトに、\n成分と製法にこだわったアイテムをお届けしています。<br>\nすべての製品に満足保証を設けており、安心してお試しいただけます。\n</p>",
+      "vendor": "NatureCraft",
+      "product_type": "Skin Care",
+      "tags": [
+        "保湿クリーム",
+        "スキンケア",
+        "乾燥肌",
+        "敏感肌",
+        "保湿",
+        "NatureCraft",
+        "高濃度ヒアルロン酸",
+        "セラミド配合",
+        "無香料",
+        "20〜40代女性",
+        "乾燥肌の方",
+        "敏感肌の方"
+      ],
+      "variants": [
+        {
+          "price": "3980",
+          "sku": "SKU-001",
+          "inventory_management": "shopify"
+        }
+      ],
+      "metafields": {
+        "seo_title": "プレミアム保湿クリーム 50g｜高濃度ヒアルロン酸｜NatureCraft",
+        "seo_description": "プレミアム保湿クリーム 50g。高濃度ヒアルロン酸。NatureCraft公式。"
+      },
+      "image_naming": {
+        "main": "NC001_MAIN_01.jpg",
+        "sub_ingredient": "NC001_SUB_01.jpg",
+        "scene": "NC001_SCENE_01.jpg",
+        "infographic": "NC001_INFOG_01.jpg",
+        "naming_rule": "NC001_{TYPE}_{NUMBER}.jpg  例: MAIN/SUB/SCENE/INFOG"
+      }
+    },
+    {
+      "product_code": "SKU-002",
+      "title": "オーガニックシャンプー 300ml｜オーガニック認証成分99%｜NatureCraft",
+      "body_html": "<h2>「オーガニックシャンプー 300ml」について</h2>\n<p>\n毎日使うものだから、本当に良いものを選んでほしい。<br>\nNatureCraftの<strong>オーガニックシャンプー 300ml</strong>は、<strong>オーガニック認証成分99%</strong>を採用した、\n日々のケアをもっと丁寧にしたい方のためのアイテムです。\n</p>\n\n<h3>特徴・成分</h3>\n<ul>\n  <li>オーガニック認証成分99%</li>\n  <li>ノンシリコン</li>\n  <li>頭皮環境を整える</li>\n  <li>低刺激処方</li>\n</ul>\n\n<h3>おすすめの使用シーン</h3>\n<ul>\n  <li>毎日のシャンプー</li>\n  <li>頭皮ケア</li>\n  <li>ヘアサロン気分のホームケア</li>\n</ul>\n\n<h3>こんな方におすすめ</h3>\n<p>20〜50代・頭皮の悩みがある方・自然派志向の方</p>\n\n<h3>ブランドについて</h3>\n<p>\n<strong>NatureCraft</strong>は「自然の力と職人の技で、日々のケアをもっと豊かに」をコンセプトに、\n成分と製法にこだわったアイテムをお届けしています。<br>\nすべての製品に満足保証を設けており、安心してお試しいただけます。\n</p>",
+      "vendor": "NatureCraft",
+      "product_type": "Hair Care",
+      "tags": [
+        "シャンプー",
+        "ヘアケア",
+        "頭皮ケア",
+        "オーガニック",
+        "ノンシリコン",
+        "NatureCraft",
+        "オーガニック認証成分99%",
+        "頭皮環境を整える",
+        "20〜50代",
+        "頭皮の悩みがある方",
+        "自然派志向の方"
+      ],
+      "variants": [
+        {
+          "price": "6800",
+          "sku": "SKU-002",
+          "inventory_management": "shopify"
+        }
+      ],
+      "metafields": {
+        "seo_title": "オーガニックシャンプー 300ml｜オーガニック認証成分99%｜NatureCraft",
+        "seo_description": "オーガニックシャンプー 300ml。オーガニック認証成分99%。NatureCraft公式。"
+      },
+      "image_naming": {
+        "main": "NC002_MAIN_01.jpg",
+        "sub_ingredient": "NC002_SUB_01.jpg",
+        "scene": "NC002_SCENE_01.jpg",
+        "infographic": "NC002_INFOG_01.jpg",
+        "naming_rule": "NC002_{TYPE}_{NUMBER}.jpg  例: MAIN/SUB/SCENE/INFOG"
+      }
+    },
+    {
+      "product_code": "SKU-003",
+      "title": "竹製歯ブラシ 3本セット｜竹100%天然素材｜NatureCraft",
+      "body_html": "<h2>「竹製歯ブラシ 3本セット」について</h2>\n<p>\n毎日使うものだから、本当に良いものを選んでほしい。<br>\nNatureCraftの<strong>竹製歯ブラシ 3本セット</strong>は、<strong>竹100%天然素材</strong>を採用した、\n日々のケアをもっと丁寧にしたい方のためのアイテムです。\n</p>\n\n<h3>特徴・成分</h3>\n<ul>\n  <li>竹100%天然素材</li>\n  <li>生分解性</li>\n  <li>極細ナイロン毛</li>\n  <li>抗菌作用</li>\n</ul>\n\n<h3>おすすめの使用シーン</h3>\n<ul>\n  <li>毎日の歯磨き</li>\n  <li>旅行</li>\n  <li>アウトドア</li>\n  <li>ギフト</li>\n</ul>\n\n<h3>こんな方におすすめ</h3>\n<p>エコ意識の高い20〜40代・サステナブルな生活をしたい方</p>\n\n<h3>ブランドについて</h3>\n<p>\n<strong>NatureCraft</strong>は「自然の力と職人の技で、日々のケアをもっと豊かに」をコンセプトに、\n成分と製法にこだわったアイテムをお届けしています。<br>\nすべての製品に満足保証を設けており、安心してお試しいただけます。\n</p>",
+      "vendor": "NatureCraft",
+      "product_type": "Oral Care",
+      "tags": [
+        "歯ブラシ",
+        "オーラルケア",
+        "竹製",
+        "エコ",
+        "歯磨き",
+        "NatureCraft",
+        "竹100%天然素材",
+        "生分解性",
+        "極細ナイロン毛",
+        "エコ意識の高い20〜40代",
+        "サステナブルな生活をしたい方"
+      ],
+      "variants": [
+        {
+          "price": "1200",
+          "sku": "SKU-003",
+          "inventory_management": "shopify"
+        }
+      ],
+      "metafields": {
+        "seo_title": "竹製歯ブラシ 3本セット｜竹100%天然素材｜NatureCraft",
+        "seo_description": "竹製歯ブラシ 3本セット。竹100%天然素材。NatureCraft公式。"
+      },
+      "image_naming": {
+        "main": "NC003_MAIN_01.jpg",
+        "sub_ingredient": "NC003_SUB_01.jpg",
+        "scene": "NC003_SCENE_01.jpg",
+        "infographic": "NC003_INFOG_01.jpg",
+        "naming_rule": "NC003_{TYPE}_{NUMBER}.jpg  例: MAIN/SUB/SCENE/INFOG"
+      }
+    },
+    {
+      "product_code": "SKU-004",
+      "title": "電動アロマディフューザー｜超音波式｜NatureCraft",
+      "body_html": "<h2>「電動アロマディフューザー」について</h2>\n<p>\n毎日使うものだから、本当に良いものを選んでほしい。<br>\nNatureCraftの<strong>電動アロマディフューザー</strong>は、<strong>超音波式</strong>を採用した、\n日々のケアをもっと丁寧にしたい方のためのアイテムです。\n</p>\n\n<h3>特徴・成分</h3>\n<ul>\n  <li>超音波式</li>\n  <li>7色LEDライト</li>\n  <li>3段階タイマー機能</li>\n  <li>静音設計</li>\n  <li>BPA不使用</li>\n</ul>\n\n<h3>おすすめの使用シーン</h3>\n<ul>\n  <li>寝室</li>\n  <li>リビング</li>\n  <li>ヨガ</li>\n  <li>瞑想</li>\n  <li>テレワーク中のリフレッシュ</li>\n</ul>\n\n<h3>こんな方におすすめ</h3>\n<p>家でリラックスしたい方・インテリア好き・ヨガ・瞑想愛好者</p>\n\n<h3>ブランドについて</h3>\n<p>\n<strong>NatureCraft</strong>は「自然の力と職人の技で、日々のケアをもっと豊かに」をコンセプトに、\n成分と製法にこだわったアイテムをお届けしています。<br>\nすべての製品に満足保証を設けており、安心してお試しいただけます。\n</p>",
+      "vendor": "NatureCraft",
+      "product_type": "Aromatherapy",
+      "tags": [
+        "アロマディフューザー",
+        "リラックス",
+        "超音波",
+        "加湿器",
+        "アロマ",
+        "アロマ・リラックス",
+        "NatureCraft",
+        "超音波式",
+        "7色LEDライト",
+        "3段階タイマー機能",
+        "家でリラックスしたい方",
+        "インテリア好き",
+        "ヨガ",
+        "瞑想愛好者"
+      ],
+      "variants": [
+        {
+          "price": "9800",
+          "sku": "SKU-004",
+          "inventory_management": "shopify"
+        }
+      ],
+      "metafields": {
+        "seo_title": "電動アロマディフューザー｜超音波式｜NatureCraft",
+        "seo_description": "電動アロマディフューザー。超音波式。NatureCraft公式。"
+      },
+      "image_naming": {
+        "main": "NC004_MAIN_01.jpg",
+        "sub_ingredient": "NC004_SUB_01.jpg",
+        "scene": "NC004_SCENE_01.jpg",
+        "infographic": "NC004_INFOG_01.jpg",
+        "naming_rule": "NC004_{TYPE}_{NUMBER}.jpg  例: MAIN/SUB/SCENE/INFOG"
+      }
+    },
+    {
+      "product_code": "SKU-005",
+      "title": "天然ハーブティー 20袋入｜カモミール｜NatureCraft",
+      "body_html": "<h2>「天然ハーブティー 20袋入」について</h2>\n<p>\n毎日使うものだから、本当に良いものを選んでほしい。<br>\nNatureCraftの<strong>天然ハーブティー 20袋入</strong>は、<strong>カモミール</strong>を採用した、\n日々のケアをもっと丁寧にしたい方のためのアイテムです。\n</p>\n\n<h3>特徴・成分</h3>\n<ul>\n  <li>カモミール</li>\n  <li>ミント</li>\n  <li>ローズヒップ配合</li>\n  <li>ノンカフェイン</li>\n  <li>農薬不使用</li>\n  <li>ティーバッグ個包装</li>\n</ul>\n\n<h3>おすすめの使用シーン</h3>\n<ul>\n  <li>就寝前</li>\n  <li>リラックスタイム</li>\n  <li>読書中</li>\n  <li>食後のひとやすみ</li>\n</ul>\n\n<h3>こんな方におすすめ</h3>\n<p>カフェイン控えめな生活をしたい方・妊娠中・授乳中の方・リラックスタイムを大切にする方</p>\n\n<h3>ブランドについて</h3>\n<p>\n<strong>NatureCraft</strong>は「自然の力と職人の技で、日々のケアをもっと豊かに」をコンセプトに、\n成分と製法にこだわったアイテムをお届けしています。<br>\nすべての製品に満足保証を設けており、安心してお試しいただけます。\n</p>",
+      "vendor": "NatureCraft",
+      "product_type": "Food & Beverage",
+      "tags": [
+        "ハーブティー",
+        "ノンカフェイン",
+        "オーガニック",
+        "ティーバッグ",
+        "フード・ドリンク",
+        "NatureCraft",
+        "カモミール",
+        "ミント",
+        "ローズヒップ配合",
+        "カフェイン控えめな生活をしたい方",
+        "妊娠中",
+        "授乳中の方",
+        "リラックスタイムを大切にする方"
+      ],
+      "variants": [
+        {
+          "price": "2500",
+          "sku": "SKU-005",
+          "inventory_management": "shopify"
+        }
+      ],
+      "metafields": {
+        "seo_title": "天然ハーブティー 20袋入｜カモミール｜NatureCraft",
+        "seo_description": "天然ハーブティー 20袋入。カモミール。NatureCraft公式。"
+      },
+      "image_naming": {
+        "main": "NC005_MAIN_01.jpg",
+        "sub_ingredient": "NC005_SUB_01.jpg",
+        "scene": "NC005_SCENE_01.jpg",
+        "infographic": "NC005_INFOG_01.jpg",
+        "naming_rule": "NC005_{TYPE}_{NUMBER}.jpg  例: MAIN/SUB/SCENE/INFOG"
+      }
+    },
+    {
+      "product_code": "SKU-006",
+      "title": "シルクピローケース 2枚組｜100%シルク｜NatureCraft",
+      "body_html": "<h2>「シルクピローケース 2枚組」について</h2>\n<p>\n毎日使うものだから、本当に良いものを選んでほしい。<br>\nNatureCraftの<strong>シルクピローケース 2枚組</strong>は、<strong>100%シルク</strong>を採用した、\n日々のケアをもっと丁寧にしたい方のためのアイテムです。\n</p>\n\n<h3>特徴・成分</h3>\n<ul>\n  <li>100%シルク</li>\n  <li>22匁</li>\n  <li>肌への摩擦を軽減</li>\n  <li>髪のパサつき防止</li>\n  <li>肌ざわりなめらか</li>\n</ul>\n\n<h3>おすすめの使用シーン</h3>\n<ul>\n  <li>毎日の睡眠</li>\n  <li>美容ケア</li>\n  <li>誕生日</li>\n  <li>母の日ギフト</li>\n  <li>自分へのご褒美</li>\n</ul>\n\n<h3>こんな方におすすめ</h3>\n<p>美容意識の高い30〜50代女性・ヘアケアにこだわる方・質の高い睡眠を求める方</p>\n\n<h3>ブランドについて</h3>\n<p>\n<strong>NatureCraft</strong>は「自然の力と職人の技で、日々のケアをもっと豊かに」をコンセプトに、\n成分と製法にこだわったアイテムをお届けしています。<br>\nすべての製品に満足保証を設けており、安心してお試しいただけます。\n</p>",
+      "vendor": "NatureCraft",
+      "product_type": "Bedding",
+      "tags": [
+        "シルク",
+        "ピローケース",
+        "枕カバー",
+        "シルク枕カバー",
+        "美容",
+        "寝具・インテリア",
+        "NatureCraft",
+        "100%シルク",
+        "22匁",
+        "肌への摩擦を軽減",
+        "美容意識の高い30〜50代女性",
+        "ヘアケアにこだわる方",
+        "質の高い睡眠を求める方"
+      ],
+      "variants": [
+        {
+          "price": "15000",
+          "sku": "SKU-006",
+          "inventory_management": "shopify"
+        }
+      ],
+      "metafields": {
+        "seo_title": "シルクピローケース 2枚組｜100%シルク｜NatureCraft",
+        "seo_description": "シルクピローケース 2枚組。100%シルク。NatureCraft公式。"
+      },
+      "image_naming": {
+        "main": "NC006_MAIN_01.jpg",
+        "sub_ingredient": "NC006_SUB_01.jpg",
+        "scene": "NC006_SCENE_01.jpg",
+        "infographic": "NC006_INFOG_01.jpg",
+        "naming_rule": "NC006_{TYPE}_{NUMBER}.jpg  例: MAIN/SUB/SCENE/INFOG"
+      }
+    }
+  ]
+}
